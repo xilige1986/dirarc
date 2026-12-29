@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="28" viewBox="0 0 168 28" role="img" aria-label="Verified on DirArc">
+  <defs>
+    <clipPath id="r"><rect width="168" height="28" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="100" height="28" fill="#333D4F"/>
+    <rect x="100" width="68" height="28" fill="#1E5FD9"/>
+    <circle cx="18" cy="14" r="8" fill="#1E5FD9"/>
+    <path d="M14.3 14.2l2.6 2.6 5.1-5.4" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="62" y="18" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" letter-spacing="0.5" fill="#FFFFFF" text-anchor="middle">VERIFIED ON</text>
+    <text x="134" y="18.5" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DirArc</text>
+  </g>
+</svg>

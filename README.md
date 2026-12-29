@@ -1,6 +1,16 @@
 # DirArc
 
+<p align="center">
+  <img src="assets/dirarc-logo.png" alt="DirArc" width="90" />
+</p>
+
 **Not just products — share your stories too.**
+
+<p align="center">
+  <a href="https://www.dirarc.com"><img src="assets/badge-featured.svg" alt="Featured on DirArc" /></a>
+  <a href="https://www.dirarc.com/how-it-works"><img src="assets/badge-verified.svg" alt="Verified on DirArc" /></a>
+  <a href="https://www.dirarc.com/hall-of-fame"><img src="assets/badge-top3.svg" alt="Weekly Top 3 on DirArc" /></a>
+</p>
 
 [Visit dirarc.com](https://www.dirarc.com) · [中文版](README.zh-CN.md) · [How It Works](https://www.dirarc.com/how-it-works) · [Launch Guide](https://www.dirarc.com/launch-guide) · [Weekly Top 3](https://www.dirarc.com/hall-of-fame) · [Submit your project](https://www.dirarc.com/products/submit)
 
@@ -135,6 +145,34 @@ Each comment counts as two votes. Products are ranked by score, highest first:
 **Verify Badge winners (top 3)**
 
 - **Automatic upgrade from nofollow to dofollow** links, adding SEO authority on top of traffic and recognition.
+
+* * *
+
+## Badges & assets
+
+Official DirArc badge artwork for your website and launch pages. All SVGs live in [`assets/`](assets/) and link back to `https://www.dirarc.com` (add `?ref=badge` if you want to tag referral traffic).
+
+| Badge | Preview | Use it for |
+| --- | --- | --- |
+| Featured on DirArc | ![Featured on DirArc](assets/badge-featured.svg) | Your launch week / homepage feature |
+| Verified on DirArc | ![Verified on DirArc](assets/badge-verified.svg) | Verify Badge plan websites |
+| Weekly Top 3 on DirArc | ![Weekly Top 3 on DirArc](assets/badge-top3.svg) | Top-3 weekly winners |
+
+**Embed on your site (HTML)**
+
+```html
+<a href="https://www.dirarc.com?ref=badge">
+  <img src="https://raw.githubusercontent.com/xilige1986/dirarc/main/assets/badge-featured.svg" alt="Featured on DirArc" width="168" height="28" />
+</a>
+```
+
+**Markdown**
+
+```markdown
+[![Featured on DirArc](https://raw.githubusercontent.com/xilige1986/dirarc/main/assets/badge-featured.svg)](https://www.dirarc.com?ref=badge)
+```
+
+Replace `badge-featured.svg` with `badge-verified.svg` or `badge-top3.svg` as appropriate, or copy the files from `assets/` into your own site. Winners also receive official winner badge assets on their DirArc project page.
 
 * * *
 

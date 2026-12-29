@@ -1,6 +1,16 @@
 # DirArc
 
+<p align="center">
+  <img src="assets/dirarc-logo.png" alt="DirArc" width="90" />
+</p>
+
 **不只是产品，也分享你的故事。**
+
+<p align="center">
+  <a href="https://www.dirarc.com"><img src="assets/badge-featured.svg" alt="Featured on DirArc" /></a>
+  <a href="https://www.dirarc.com/how-it-works"><img src="assets/badge-verified.svg" alt="Verified on DirArc" /></a>
+  <a href="https://www.dirarc.com/hall-of-fame"><img src="assets/badge-top3.svg" alt="Weekly Top 3 on DirArc" /></a>
+</p>
 
 [访问 dirarc.com](https://www.dirarc.com) · [English](README.md) · [工作原理](https://www.dirarc.com/zh/how-it-works) · [发布指南](https://www.dirarc.com/zh/launch-guide) · [每周 Top 3](https://www.dirarc.com/hall-of-fame) · [提交你的产品](https://www.dirarc.com/zh/products/submit)
 
@@ -135,6 +145,34 @@ Score = 点赞数 + (评论数 × 2)
 **徽章验证前三名额外获得**
 
 - 链接**自动从 nofollow 升级为 dofollow**，在流量与荣誉之外增加 SEO 权重。
+
+* * *
+
+## 徽章与素材
+
+可用于自己网站与发布页的 DirArc 徽章素材，全部位于 [`assets/`](assets/)，默认链回 `https://www.dirarc.com`（如需统计来源可附加 `?ref=badge`）。
+
+| 徽章 | 预览 | 适用场景 |
+| --- | --- | --- |
+| Featured on DirArc | ![Featured on DirArc](assets/badge-featured.svg) | 发布周首页展示 / 官网首页 |
+| Verified on DirArc | ![Verified on DirArc](assets/badge-verified.svg) | 徽章验证套餐网站 |
+| Weekly Top 3 on DirArc | ![Weekly Top 3 on DirArc](assets/badge-top3.svg) | 每周前三优胜者 |
+
+**嵌入自己网站（HTML）**
+
+```html
+<a href="https://www.dirarc.com?ref=badge">
+  <img src="https://raw.githubusercontent.com/xilige1986/dirarc/main/assets/badge-featured.svg" alt="Featured on DirArc" width="168" height="28" />
+</a>
+```
+
+**Markdown**
+
+```markdown
+[![Featured on DirArc](https://raw.githubusercontent.com/xilige1986/dirarc/main/assets/badge-featured.svg)](https://www.dirarc.com?ref=badge)
+```
+
+按需将 `badge-featured.svg` 替换为 `badge-verified.svg` 或 `badge-top3.svg`，也可以直接把 `assets/` 中的文件复制到自己网站。获奖者还可在 DirArc 项目页获取官方优胜者徽章素材。
 
 * * *
 

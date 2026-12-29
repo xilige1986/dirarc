@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="28" viewBox="0 0 176 28" role="img" aria-label="Weekly Top 3 on DirArc">
+  <defs>
+    <clipPath id="r"><rect width="176" height="28" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="108" height="28" fill="#333D4F"/>
+    <rect x="108" width="68" height="28" fill="#F26A3D"/>
+    <path d="M13 7h10v4a5 5 0 0 1-10 0V7zm-3 0h3v3a4 4 0 0 1-3 3V7zm16 0h3v6a4 4 0 0 1-3-3V7zm-5 9h4v5h-4v-5zm-4 5h12v2H13v-2z" fill="#FFD166"/>
+    <text x="66" y="18" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" letter-spacing="0.5" fill="#FFFFFF" text-anchor="middle">WEEKLY TOP 3</text>
+    <text x="142" y="18.5" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DirArc</text>
+  </g>
+</svg>

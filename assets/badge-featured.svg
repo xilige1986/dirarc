@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="28" viewBox="0 0 168 28" role="img" aria-label="Featured on DirArc">
+  <defs>
+    <clipPath id="r"><rect width="168" height="28" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="100" height="28" fill="#333D4F"/>
+    <rect x="100" width="68" height="28" fill="#F26A3D"/>
+    <path d="M18 8.5l2.3 4.7 5.2.8-3.8 3.7.9 5.2-4.6-2.4-4.6 2.4.9-5.2-3.8-3.7 5.2-.8z" fill="#FFD166"/>
+    <text x="62" y="18" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" letter-spacing="0.5" fill="#FFFFFF" text-anchor="middle">FEATURED ON</text>
+    <text x="134" y="18.5" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DirArc</text>
+  </g>
+</svg>
