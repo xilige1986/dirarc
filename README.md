@@ -157,6 +157,8 @@ Official DirArc badge artwork for your website and launch pages. All SVGs live i
 | Featured on DirArc | ![Featured on DirArc](assets/badge-featured.svg) | Your launch week / homepage feature |
 | Verified on DirArc | ![Verified on DirArc](assets/badge-verified.svg) | Verify Badge plan websites |
 | Weekly Top 3 on DirArc | ![Weekly Top 3 on DirArc](assets/badge-top3.svg) | Top-3 weekly winners |
+| Official DirArc Recommend (light) | ![Recommended on DirArc](assets/badge-dirarc-recommend-light.svg) | Official site badge (`/badge/dirarc-recommend-light.svg`) |
+| Official DirArc Recommend (dark) | ![Recommended on DirArc (dark)](assets/badge-dirarc-recommend-dark.svg) | Official site badge (`/badge/dirarc-recommend-dark.svg`) |
 
 **Embed on your site (HTML)**
 

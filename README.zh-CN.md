@@ -157,6 +157,8 @@ Score = 点赞数 + (评论数 × 2)
 | Featured on DirArc | ![Featured on DirArc](assets/badge-featured.svg) | 发布周首页展示 / 官网首页 |
 | Verified on DirArc | ![Verified on DirArc](assets/badge-verified.svg) | 徽章验证套餐网站 |
 | Weekly Top 3 on DirArc | ![Weekly Top 3 on DirArc](assets/badge-top3.svg) | 每周前三优胜者 |
+| 官方推荐徽章（浅色） | ![Recommended on DirArc](assets/badge-dirarc-recommend-light.svg) | 官网徽章 `/badge/dirarc-recommend-light.svg` |
+| 官方推荐徽章（深色） | ![Recommended on DirArc (dark)](assets/badge-dirarc-recommend-dark.svg) | 官网徽章 `/badge/dirarc-recommend-dark.svg` |
 
 **嵌入自己网站（HTML）**
 
